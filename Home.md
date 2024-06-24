@@ -1,0 +1,1 @@
+Welcome to the RBLX-Good-Games-Index wiki!
